@@ -1,0 +1,26 @@
+# macOS, editors and local tooling
+.DS_Store
+.AppleDouble
+._*
+.idea/
+.vscode/
+*.swp
+node_modules/
+.playwright/
+test-results/
+playwright-report/
+*.log
+.env
+.env.*
+!.env.example
+
+# Design studies and handoff files at the project root only
+/*.pdf
+/*.png
+/*.zip
+/episode-1-script.md
+
+# Local project notes
+/AGENTS.md
+/ASSETS.md
+/*.bundle

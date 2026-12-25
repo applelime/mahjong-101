@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>처음 만나는 리치마작</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<div class="stage">
+<main class="paper" id="page" aria-live="polite"></main>
+<nav><button id="menu" aria-label="목차와 설정" title="목차와 설정 (M)">☰</button></nav>
+</div>
+<dialog id="guide" aria-label="실습 안내">
+ <div id="guidePage" class="paper" aria-live="polite"></div>
+ <button id="guideClose" aria-label="안내 닫기">×</button>
+ <div class="guideControls"><button id="guideBack">← 이전 안내</button><button id="guideNext">다음 안내 →</button></div>
+</dialog>
+<dialog id="drawer"><header>목차와 설정<button id="closeMenu" aria-label="닫기">×</button></header>
+<div class="tools"><label><input type="checkbox" id="numbers" checked> 숫자 표시</label><button id="full">전체 화면</button></div>
+<div id="episodes"></div><div id="chapters"></div><footer>← → 이동 · M 목차 · N 숫자 표시 · R 다시 풀기</footer></dialog>
+<script id="seriesScript" src="series.js"></script><script src="media.js"></script><script src="lesson.js"></script><script src="figures.js"></script><script src="app.js"></script>
+</body></html>
